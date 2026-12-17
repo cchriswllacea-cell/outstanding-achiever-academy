@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Outstanding Achiever Academy — quality Primary and Secondary education in Ojo, Lagos.">
+  <title>Outstanding Achiever Academy | Ojo, Lagos</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <script>
+    tailwind.config = { theme: { extend: { colors: { academy: {50:'#fdf2f8',100:'#fce7f3',500:'#ec4899',600:'#db2777',700:'#be185d',900:'#831843'} }, fontFamily: {sans:['DM Sans','sans-serif'],display:['Playfair Display','serif']} } } }
+  </script>
+  <style>
+    html{scroll-behavior:smooth} body{font-family:'DM Sans',sans-serif}
+    .hero{background:linear-gradient(90deg,rgba(65,15,38,.92),rgba(131,24,67,.35)),radial-gradient(circle at 75% 35%,#ec4899 0,transparent 18%),linear-gradient(135deg,#831843,#db2777)}
+    .hero-pattern{background-image:radial-gradient(circle at 20% 20%,rgba(255,255,255,.12) 0 1px,transparent 1px);background-size:24px 24px}
+    .nav-link{position:relative}.nav-link:after{content:'';position:absolute;left:0;bottom:-6px;width:100%;height:2px;background:#fff;transform:scaleX(0);transition:.18s}.nav-link:hover:after,.nav-link:focus:after{transform:scaleX(1)}
+  </style>
+</head>
+<body class="bg-white text-slate-800">
+  <header class="fixed inset-x-0 top-0 z-50 text-white">
+    <nav class="border-b border-white/10 bg-academy-900/95 backdrop-blur" aria-label="Main navigation">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
+        <a href="#home" class="flex items-center gap-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-white" aria-label="Outstanding Achiever Academy home">
+          <span class="grid h-12 w-12 place-items-center rounded-full bg-white text-academy-700"><i class="fa-solid fa-graduation-cap text-xl"></i></span>
+          <span><span class="block font-bold leading-tight">Outstanding Achiever Academy</span><span class="mt-1 block text-xs text-pink-100">OJO/25003 • Government Approved</span></span>
+        </a>
+        <button id="menu-button" type="button" class="grid h-11 w-11 place-items-center rounded-lg border border-white/30 md:hidden" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open navigation menu"><i class="fa-solid fa-bars"></i></button>
+        <div class="hidden items-center gap-7 md:flex">
+          <a class="nav-link text-sm font-semibold" href="#home">Home</a><a class="nav-link text-sm font-semibold" href="#about">About</a><a class="nav-link text-sm font-semibold" href="#academics">Academics</a><a class="nav-link text-sm font-semibold" href="#programs">Programs</a><a class="nav-link text-sm font-semibold" href="#gallery">Gallery</a><a class="rounded-full bg-white px-5 py-2.5 text-sm font-bold text-academy-700 hover:bg-pink-100" href="#contact">Contact</a>
+        </div>
+      </div>
+      <div id="mobile-menu" class="hidden border-t border-white/10 bg-academy-900 px-5 py-4 md:hidden">
+        <div class="mx-auto flex max-w-7xl flex-col gap-1">
+          <a class="rounded-lg px-3 py-3 hover:bg-white/10" href="#home">Home</a><a class="rounded-lg px-3 py-3 hover:bg-white/10" href="#about">About</a><a class="rounded-lg px-3 py-3 hover:bg-white/10" href="#academics">Academics</a><a class="rounded-lg px-3 py-3 hover:bg-white/10" href="#programs">Programs</a><a class="rounded-lg px-3 py-3 hover:bg-white/10" href="#gallery">Gallery</a><a class="mt-2 rounded-lg bg-white px-3 py-3 text-center font-bold text-academy-700" href="#contact">Contact the School</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero hero-pattern flex min-h-[680px] items-center pt-20 text-white lg:min-h-[760px]" aria-labelledby="hero-title">
+      <div class="mx-auto w-full max-w-7xl px-5 py-24 lg:px-8">
+        <div class="max-w-3xl">
+          <p class="mb-5 inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-4 py-2 text-sm font-semibold backdrop-blur"><i class="fa-solid fa-circle-check"></i>Government-approved in Ojo, Lagos</p>
+          <h1 id="hero-title" class="font-display text-5xl leading-tight sm:text-6xl lg:text-7xl">Building confident minds and <span class="text-pink-300">outstanding futures.</span></h1>
+          <p class="mt-6 max-w-2xl text-lg leading-relaxed text-pink-50 sm:text-xl">A supportive learning community where academic excellence, character, creativity, and leadership grow together.</p>
+          <div class="mt-9 flex flex-col gap-3 sm:flex-row">
+            <a href="#academics" class="inline-flex items-center justify-center gap-2 rounded-full bg-academy-500 px-7 py-4 font-bold shadow-lg transition hover:-translate-y-0.5 hover:bg-academy-600">Explore Academics <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#contact" class="inline-flex items-center justify-center rounded-full border border-white/40 bg-white/10 px-7 py-4 font-bold backdrop-blur transition hover:bg-white hover:text-academy-900">Admission Enquiries</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="py-20 lg:py-28" aria-labelledby="about-title">
+      <div class="mx-auto grid max-w-7xl items-center gap-12 px-5 lg:grid-cols-2 lg:px-8">
+        <div>
+          <p class="mb-3 text-sm font-bold uppercase tracking-[0.25em] text-academy-600">Welcome to our school</p>
+          <h2 id="about-title" class="font-display text-4xl text-slate-900 sm:text-5xl">Excellence guided by purpose and character</h2>
+          <div class="mt-6 space-y-5 text-lg leading-relaxed text-slate-600"><p>Outstanding Achiever Academy is a government-approved institution committed to academic excellence, character development, and holistic education.</p><p>Our caring educators provide a secure and stimulating environment where learners develop curiosity, confidence, discipline, and lifelong success.</p></div>
+          <div class="mt-8 grid grid-cols-2 gap-4">
+            <div class="rounded-2xl border border-pink-100 bg-academy-50 p-5"><i class="fa-solid fa-user-graduate text-2xl text-academy-600"></i><p class="mt-3 font-bold text-slate-900">Strong Foundation</p><p class="mt-1 text-sm text-slate-600">Primary and secondary learning</p></div>
+            <div class="rounded-2xl border border-pink-100 bg-academy-50 p-5"><i class="fa-solid fa-shield-heart text-2xl text-academy-600"></i><p class="mt-3 font-bold text-slate-900">Values-Led</p><p class="mt-1 text-sm text-slate-600">Character and personal growth</p></div>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="absolute -left-4 -top-4 h-28 w-28 rounded-3xl bg-academy-100"></div>
+          <div class="relative grid h-[420px] place-items-center overflow-hidden rounded-[2rem] bg-gradient-to-br from-academy-100 via-white to-academy-50 shadow-2xl"><i class="fa-solid fa-school text-8xl text-academy-700"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="academics" class="bg-academy-50 py-20 lg:py-28" aria-labelledby="academics-title">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="mx-auto max-w-2xl text-center"><p class="mb-3 text-sm font-bold uppercase tracking-[0.25em] text-academy-600">Academics</p><h2 id="academics-title" class="font-display text-4xl text-slate-900 sm:text-5xl">A clear pathway from early learning to excellence</h2></div>
+        <div class="mt-12 grid gap-6 md:grid-cols-3">
+          <article class="rounded-3xl bg-white p-8 shadow-sm ring-1 ring-pink-100 transition hover:-translate-y-1 hover:shadow-xl"><div class="grid h-14 w-14 place-items-center rounded-2xl bg-academy-100 text-academy-700"><i class="fa-solid fa-book-open text-2xl"></i></div><p class="mt-6 text-sm font-bold text-academy-600">Basic 1–6</p><h3 class="mt-2 text-2xl font-bold text-slate-900">Primary</h3><p class="mt-3 leading-relaxed text-slate-600">Engaging lessons that establish literacy, numeracy, curiosity, and confidence.</p></article>
+          <article class="rounded-3xl bg-white p-8 shadow-sm ring-1 ring-pink-100 transition hover:-translate-y-1 hover:shadow-xl"><div class="grid h-14 w-14 place-items-center rounded-2xl bg-academy-100 text-academy-700"><i class="fa-solid fa-flask text-2xl"></i></div><p class="mt-6 text-sm font-bold text-academy-600">JSS 1–3</p><h3 class="mt-2 text-2xl font-bold text-slate-900">Junior Secondary</h3><p class="mt-3 leading-relaxed text-slate-600">Education that strengthens independent learning, critical thinking, and subject exploration.</p></article>
+          <article class="rounded-3xl bg-white p-8 shadow-sm ring-1 ring-pink-100 transition hover:-translate-y-1 hover:shadow-xl"><div class="grid h-14 w-14 place-items-center rounded-2xl bg-academy-100 text-academy-700"><i class="fa-solid fa-award text-2xl"></i></div><p class="mt-6 text-sm font-bold text-academy-600">SSS 1–3</p><h3 class="mt-2 text-2xl font-bold text-slate-900">Senior Secondary</h3><p class="mt-3 leading-relaxed text-slate-600">Preparation that develops academic depth for examinations and future opportunities.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs" class="py-20 lg:py-28" aria-labelledby="programs-title">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="max-w-2xl"><p class="mb-3 text-sm font-bold uppercase tracking-[0.25em] text-academy-600">Beyond the classroom</p><h2 id="programs-title" class="font-display text-4xl text-slate-900 sm:text-5xl">Develop talents, interests, and confidence</h2></div>
+        <div class="mt-12 grid gap-6 md:grid-cols-3">
+          <article class="overflow-hidden rounded-3xl bg-slate-900 text-white"><div class="grid h-20 place-items-center bg-gradient-to-br from-academy-500 to-academy-700"><i class="fa-solid fa-robot text-4xl"></i></div><div class="p-7"><h3 class="text-2xl font-bold">STEM &amp; Robotics</h3><p class="mt-3 leading-relaxed text-slate-300">Hands-on activities that encourage creativity, coding, problem-solving, and discovery.</p></div></article>
+          <article class="overflow-hidden rounded-3xl bg-slate-900 text-white"><div class="grid h-20 place-items-center bg-gradient-to-br from-orange-400 to-academy-600"><i class="fa-solid fa-person-running text-4xl"></i></div><div class="p-7"><h3 class="text-2xl font-bold">Sports Academy</h3><p class="mt-3 leading-relaxed text-slate-300">Teamwork, physical fitness, discipline, and healthy competition.</p></div></article>
+          <article class="overflow-hidden rounded-3xl bg-slate-900 text-white"><div class="grid h-20 place-items-center bg-gradient-to-br from-violet-500 to-academy-600"><i class="fa-solid fa-palette text-4xl"></i></div><div class="p-7"><h3 class="text-2xl font-bold">Arts &amp; Culture</h3><p class="mt-3 leading-relaxed text-slate-300">Creative expression through visual arts, performance, culture, and presentation.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="bg-academy-50 py-20 lg:py-28" aria-labelledby="gallery-title">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="mx-auto max-w-2xl text-center"><p class="mb-3 text-sm font-bold uppercase tracking-[0.25em] text-academy-600">Our campus</p><h2 id="gallery-title" class="font-display text-4xl text-slate-900 sm:text-5xl">Explore life at Outstanding Achiever</h2></div>
+        <div class="mt-12 grid gap-5 md:grid-cols-3">
+          <div class="grid h-72 place-items-center rounded-3xl bg-gradient-to-br from-academy-100 to-academy-500 text-white shadow-md"><i class="fa-solid fa-school text-7xl"></i></div>
+          <div class="grid h-72 place-items-center rounded-3xl bg-gradient-to-br from-pink-200 to-pink-500 text-white shadow-md"><i class="fa-solid fa-building text-7xl"></i></div>
+          <div class="grid h-72 place-items-center rounded-3xl bg-gradient-to-br from-violet-200 to-academy-700 text-white shadow-md"><i class="fa-solid fa-stamp text-7xl"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="bg-academy-900 py-20 text-white lg:py-24" aria-labelledby="contact-title">
+      <div class="mx-auto grid max-w-7xl gap-10 px-5 lg:grid-cols-[1fr_1fr] lg:items-center lg:px-8">
+        <div><p class="mb-3 text-sm font-bold uppercase tracking-[0.25em] text-pink-300">Admissions</p><h2 id="contact-title" class="font-display text-4xl sm:text-5xl">Ready to join the Achievers family?</h2><p class="mt-5 max-w-xl text-lg leading-relaxed text-pink-100">Contact the school for admissions, available classes, application requirements, and a campus visit.</p></div>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div class="rounded-2xl border border-white/15 bg-white/10 p-6 backdrop-blur"><i class="fa-solid fa-location-dot text-2xl text-pink-300"></i><h3 class="mt-4 font-bold">Location</h3><p class="mt-1 text-pink-100">Ojo, Lagos State, Nigeria</p></div>
+          <div class="rounded-2xl border border-white/15 bg-white/10 p-6 backdrop-blur"><i class="fa-solid fa-phone text-2xl text-pink-300"></i><h3 class="mt-4 font-bold">Admissions</h3><p class="mt-1 text-pink-100">Contact the school office</p></div>
+          <div class="rounded-2xl border border-white/15 bg-white/10 p-6 backdrop-blur sm:col-span-2"><i class="fa-solid fa-stamp text-2xl text-pink-300"></i><h3 class="mt-4 font-bold">Approval Number</h3><p class="mt-1 font-semibold text-pink-100">OJO/25003</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-slate-950 py-8 text-slate-300"><div class="mx-auto flex max-w-7xl flex-col gap-3 px-5 text-center text-sm md:flex-row md:items-center md:justify-between md:text-left lg:px-8"><p>&copy; 2026 Outstanding Achiever Academy. All rights reserved.</p><a href="#home" class="font-semibold text-white hover:text-pink-300"><i class="fa-solid fa-arrow-up mr-2"></i>Back to top</a></div></footer>
+
+  <script>
+    const menuButton=document.getElementById('menu-button'); const mobileMenu=document.getElementById('mobile-menu');
+    menuButton.addEventListener('click',()=>{const isOpen=menuButton.getAttribute('aria-expanded')==='true';menuButton.setAttribute('aria-expanded',String(!isOpen));menuButton.setAttribute('aria-label',isOpen?'Open navigation menu':'Close navigation menu');mobileMenu.classList.toggle('hidden');menuButton.innerHTML=isOpen?' <i class="fa-solid fa-bars"></i>':'<i class="fa-solid fa-xmark"></i>';});
+    mobileMenu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{mobileMenu.classList.add('hidden');menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Open navigation menu');menuButton.innerHTML='<i class="fa-solid fa-bars"></i>';}));
+  </script>
+</body>
+</html>
